@@ -24,7 +24,7 @@ from instagrapi.exceptions import FeedbackRequired, LoginRequired, PleaseWaitFew
 STOP_EXCEPTIONS = (PleaseWaitFewMinutes, FeedbackRequired, LoginRequired)
 HOST = '0.0.0.0'
 PORT = int(os.environ.get('PORT', 8765))
-PANEL_PASSWORD = 'XNSIGV3'
+PANEL_PASSWORD = 'XNSOWNS'
 SAAVN_API_BASE = 'https://newsvaan-1.onrender.com'
 XYT_API_BASE = 'https://xnsapi.up.railway.app'
 XYT_API_KEY = '887a074a7da4a38ceea267bae71191821789b36279dd651fbc18615388901b8d'
